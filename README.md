@@ -27,3 +27,7 @@ Desacoplamento entre criação e uso dos objetos.
 Facilidade para adicionar novos tipos de pagamento sem alterar código existente.
 
 Maior flexibilidade e extensibilidade.
+
+***DIAGRAMA DE CLASSES***
+
+<img width="1581" height="845" alt="Factory method" src="https://github.com/user-attachments/assets/2c7874d4-7b57-484a-8b8b-3493428386af" />
